@@ -1,0 +1,6 @@
+{
+  "scope": "x_snc_security_t_1",
+  "scopeId": "6c11cb410f648f10078879e300d1b2e4",
+  "name": "Security Testing Management",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
